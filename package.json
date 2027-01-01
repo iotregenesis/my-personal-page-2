@@ -9,9 +9,27 @@
     "dev": "bun run --bun astro dev",
     "build": "bun run --bun astro build",
     "preview": "astro preview",
-    "astro": "astro"
+    "astro": "astro",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
   },
   "dependencies": {
-    "astro": "6.4.8"
+    "@tailwindcss/vite": "^4.3.5",
+    "astro": "6.4.8",
+    "tailwindcss": "^4.3.5"
+  },
+  "devDependencies": {
+    "daisyui": "^5.8.3",
+    "prettier": "3.10.3",
+    "prettier-plugin-astro": "1.1.2",
+    "prettier-plugin-tailwindcss": "^0.8.1"
+  },
+  "overrides": {
+    "@astrojs/compiler-binding": "0.5.2",
+    "@astrojs/compiler-binding-linux-x64-gnu": "0.5.2"
+  },
+  "resolutions": {
+    "@astrojs/compiler-binding": "0.5.2",
+    "@astrojs/compiler-binding-linux-x64-gnu": "0.5.2"
   }
 }
